@@ -1,0 +1,66 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    height: 100%;
+    width: 100%;
+}
+.main{
+    height: 100%;
+    width: 100%;
+    background-color: cyan;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.card{
+    height: 420px;
+    width: 300px;
+    background-color: #fff;
+    border-radius: 15px;
+    position: relative;
+    border: 2px solid black;
+    overflow: hidden;
+}
+#storiya{
+    height: 120px;
+    padding: 20px;
+    border-bottom: 1px solid#555;
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    
+}
+#storiya::-webkit-scrollbar{
+    display: none;
+}
+.story{
+    height: 80px;
+    width: 80px;
+   border: 3px solid red;
+    border-radius: 50%;
+    overflow: hidden;
+  display: inline-block;
+  margin-right: 5px;
+ 
+}
+.story img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    
+}
+.full-screen{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    display: none;
+    
+    background-image: cover;
+    background-position: center;
+}
